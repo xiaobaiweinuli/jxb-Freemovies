@@ -1,0 +1,20 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA-256-Digest-Manifest: kJxDjVsq+d4szsmMPss+n122nfczqeio8c9Ueuf6Njg=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: Hxksuiw4IId/RLRSAorvKra70PkBEfRk3csqci+7+3E=
+
+Name: assets/xposed_init
+SHA-256-Digest: P/5GneGqwpJbW5CdiGvR3TRyy5gSq+wewWj6wHMUy9Y=
+
+Name: assets/xposedscope
+SHA-256-Digest: LXrY+ySyamxLOgwWbxhREb7EbhZM/t6v8UZBSw1dW6Y=
+
+Name: classes.dex
+SHA-256-Digest: wNw3Zog9S3TAmEDPBYtTf+wlnEjZUSz59VOxtgZPmew=
+
+Name: resources.arsc
+SHA-256-Digest: DOfixLv34//OvBy/iFyDNDwpYmmLgGyzdbTXwl9G2Yw=
+

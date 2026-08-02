@@ -1,0 +1,29 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA-256-Digest-Manifest: jRJOCHiXMSnElLde8uWZtfc89icBEl5iwomIFVg8cqs=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: KEQIfahIQP2mro5tlhH4hm88lfpStFXTa+66ULRx8dc=
+
+Name: META-INF/com/android/build/gradle/app-metadata.properties
+SHA-256-Digest: HcxkjXBIV8YK4SPHKkG1OfXAMC3/rWnDOmXTy8MXkwI=
+
+Name: META-INF/nanohttpd/default-mimetypes.properties
+SHA-256-Digest: Uq/JLLcL1IFDPl5zUZ9RQoPJhB7SP1KDDOvRbQ4UQFg=
+
+Name: META-INF/nanohttpd/mimetypes.properties
+SHA-256-Digest: nsklK1sGrSPFryUOyEA+Y43jhhKij38A7RRBEOvSs7o=
+
+Name: META-INF/version-control-info.textproto
+SHA-256-Digest: bGPYrKSsmb5tpmtltqs82gWayRJtXwCM3VXJFk8mnb8=
+
+Name: assets/xposed_init
+SHA-256-Digest: BKhH5StwK7ntZazEdbJbL5yB7hFf6pQK6yj1HbGypaQ=
+
+Name: classes.dex
+SHA-256-Digest: AMK/wo3+VqM5+x8HiJmcvLPJj6COyUTPL9HjmgnA/dM=
+
+Name: resources.arsc
+SHA-256-Digest: 9ssWwHjoXQuwUpsOOkxT5lw/7IPAmnRzIknr2AaRw2U=
+

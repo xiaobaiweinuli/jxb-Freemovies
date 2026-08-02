@@ -1,0 +1,26 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA-256-Digest: fkNfg74P7BQeCg7mV7jGz9gQSoIzXVqItNcCCekh73g=
+
+Name: META-INF/com/android/build/gradle/app-metadata.properties
+SHA-256-Digest: IWuWJTohOnH5zKgaIdz+rCElGP4go9qEOAZ3pAZ1vng=
+
+Name: META-INF/nanohttpd/default-mimetypes.properties
+SHA-256-Digest: 2dqavc4ZYzYhIQttQEHBZoxUwGScpHNCPBYPHTPIdF0=
+
+Name: META-INF/nanohttpd/mimetypes.properties
+SHA-256-Digest: ugXWSqViNeC1RD0xX1KVuiZytxHR3o+upDmzxPs7BLE=
+
+Name: META-INF/version-control-info.textproto
+SHA-256-Digest: ONN3r6drY2Tlv1Uc9P/sGogaRhAqAEf1I/vxSODfaSg=
+
+Name: assets/xposed_init
+SHA-256-Digest: GDNSH9BshkcweNAUs76JfcTWRwu01RxJW5H/wFUj1g8=
+
+Name: classes.dex
+SHA-256-Digest: gUyLu6p/EDcFGsL26jD0Jt6KXb1efwfIyLEZdO2/TGU=
+
+Name: resources.arsc
+SHA-256-Digest: 5R0AtYkJYSv+FNev1THKLJg5Ts9IfGrBRJ30ydJYG1o=
+

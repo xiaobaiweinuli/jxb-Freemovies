@@ -1,0 +1,17 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA-256-Digest: 78JH9P+/wSv6nK6/a2Y5RJvMD27qEVXECu2xrQMrFz0=
+
+Name: assets/xposed_init
+SHA-256-Digest: D6Q15Skc5Jt1vBJpBKorDvu5hW2s8vykvVmHO0UqjNw=
+
+Name: assets/xposedscope
+SHA-256-Digest: su7mYVB87E/DoBwycYJVk514p4JaOUzdDuZ+ILkdA+8=
+
+Name: classes.dex
+SHA-256-Digest: zJuf2+0GPUlzinKF/JEqTo3vHWTxAS4ufO2GmERvLaQ=
+
+Name: resources.arsc
+SHA-256-Digest: 2SGcWJaqWaYhe/EP74dgZNArKHgKIVMdLQDpT7fEHd0=
+
